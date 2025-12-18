@@ -20,4 +20,19 @@ export const sideBarItemList: { name: string; items: Item[] }[] = [
       },
     ],
   },
+  {
+    name: 'Advanced Patterns',
+    items: [
+      {
+        name: 'Custom Hooks & Optimization',
+        slug: 'examples',
+        description: 'Performance patterns, custom hooks, error boundaries',
+      },
+      {
+        name: 'Form Handling',
+        slug: 'forms',
+        description: 'React Hook Form + Zod validation',
+      },
+    ],
+  },
 ];

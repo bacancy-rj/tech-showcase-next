@@ -23,6 +23,10 @@ const eslintConfig = [
       "tailwindcss/classnames-order": "off",
       "react/no-unescaped-entities": "off",
       "@next/next/no-page-custom-font": "off",
+      "no-unused-vars": ["error", { 
+        "argsIgnorePattern": "^_",
+        "varsIgnorePattern": "^_"
+      }],
     }
   }),
 ];
